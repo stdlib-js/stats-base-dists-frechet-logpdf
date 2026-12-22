@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-12)
+## Unreleased (2026-12-22)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`9889f4f`](https://github.com/stdlib-js/stdlib/commit/9889f4f85ac6cb06eb73bdc835b846c5abbfd923) - **docs:** fix examples [(#17779)](https://github.com/stdlib-js/stdlib/pull/17779) _(by Aniket Rana)_
 -   [`7349dff`](https://github.com/stdlib-js/stdlib/commit/7349dffeddd90289879f06e70acc1be8544af75b) - **style:** add missing whitespace [(#16507)](https://github.com/stdlib-js/stdlib/pull/16507) _(by Philipp Burckhardt)_
 -   [`0aa4726`](https://github.com/stdlib-js/stdlib/commit/0aa472653c091755b5de284e0a3896ac4d36aae3) - **test:** migrate `stats/base/dists/frechet/logpdf` to ULP-based assertions [(#14851)](https://github.com/stdlib-js/stdlib/pull/14851) _(by Athan Reines)_
 -   [`6e22696`](https://github.com/stdlib-js/stdlib/commit/6e22696e475dacbea43f660117c957b6af1f3a6f) - **chore:** clean-up [(#14338)](https://github.com/stdlib-js/stdlib/pull/14338) _(by Philipp Burckhardt)_
@@ -30,8 +31,9 @@
 
 ### Contributors
 
-A total of 4 people contributed to this release. Thank you to the following contributors:
+A total of 5 people contributed to this release. Thank you to the following contributors:
 
+-   Aniket Rana
 -   Athan Reines
 -   Lokesh Ranjan
 -   Philipp Burckhardt
